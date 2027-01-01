@@ -1,5 +1,5 @@
 # Season Ledger — HR board
-_generated 2026-12-31T14:58:53+00:00 · research log, not advice · misses reported as loudly as hits_
+_generated 2027-01-01T15:28:54+00:00 · research log, not advice · misses reported as loudly as hits_
 
 | # | Date | Board | Hits | Hit% | Capture | Pen share | Cfg | Src | Note |
 |---|------|------:|-----:|-----:|--------:|----------:|-----|-----|------|
